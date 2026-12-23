@@ -81,6 +81,8 @@ Gemma2_FineTuning_Math_Teacher_Mingle/
 
 수학 문답은 전체의 0.35%(75 / 21,230)다.
 
+<br>
+
 ### 4.2 전처리
 
 - 수학 데이터의 열 이름을 `input`, `response`에서 `instruction`, `output`으로 바꾸고 빈 `url` 열을 더해 KoAlpaca와 형식을 맞췄다
@@ -95,6 +97,8 @@ Gemma2_FineTuning_Math_Teacher_Mingle/
 ### 응답:
 {답}<eos>
 ```
+
+<br>
 
 ### 4.3 파인튜닝
 
@@ -123,6 +127,8 @@ Gemma2_FineTuning_Math_Teacher_Mingle/
 
 **정량 평가는 하지 않았다.** 평가용 데이터를 따로 떼지 않아 정답률도, 원래 모델보다 나아졌는지도 알 수 없다. 남아 있는 것은 학습 손실과 응답 예시다.
 
+<br>
+
 ### 5.1 지표와 측정 상태
 
 | 지표 | 의미 | 상태 |
@@ -133,6 +139,8 @@ Gemma2_FineTuning_Math_Teacher_Mingle/
 | 응답 시간 | 질문부터 답까지 걸린 시간 | 미측정 |
 
 손실은 처음 20스텝 평균 1.768에서 다음 20스텝 평균 1.681로 내려간 뒤, 마지막 20스텝도 1.645로 거의 그대로다.
+
+<br>
 
 ### 5.2 학습 직후 한국어 응답 (노트북)
 
@@ -158,6 +166,8 @@ Gemma2_FineTuning_Math_Teacher_Mingle/
 | 거듭제곱 | 계산 예시는 맞고 **뜻풀이가 틀림** |
 | 최소공배수 | **뜻풀이가 틀리고**, 30이라고 했다가 150으로 결론을 바꿈 (정답 30) |
 
+<br>
+
 ### 5.3 채팅 화면 응답 - Chainlit
 
 [<img src="https://github.com/user-attachments/assets/64ca578b-a4f0-4a4f-b876-bce21b5db1a6" width="600" alt="Chainlit">](https://chainlit.io/)
@@ -166,6 +176,8 @@ Gemma2_FineTuning_Math_Teacher_Mingle/
 <img src="https://github.com/user-attachments/assets/8afcbf08-a187-471f-9b66-69c3c460cec0" width="600" alt="대수 설명 화면">
 
 피보나치 수열은 바르게 설명했다. 대수(algebra)를 설명해 달라는 질문에는 개념 설명 없이 4x = 32를 푸는 예시만 답했다.
+
+<br>
 
 ### 5.4 결과
 
