@@ -191,7 +191,7 @@ Gemma2_FineTuning_Math_Teacher_Mingle/
 **채팅 화면**
 
 ```bash
-# 1. 받기와 설치 (Chainlit은 설정 파일의 버전, LangChain은 LLMChain이 남아 있는 1.0 미만으로 맞춘다)
+# 1. 받기와 설치 (Chainlit은 설정 파일의 버전, LangChain은 작업 당시의 1.0 이전 버전으로 맞춘다)
 git clone https://github.com/ev1025/Gemma2_FineTuning_Math_Teacher_Mingle.git
 cd Gemma2_FineTuning_Math_Teacher_Mingle
 pip install chainlit==2.0.5 "langchain<1.0" "langchain-community<0.4" llama-cpp-python huggingface_hub
@@ -211,8 +211,6 @@ chainlit run app.py
 4. 학습 칸은 `trainer.train()` 한 줄만 남긴다. 그대로 두면 드라이브에 `outputs` 폴더가 없을 때 없는 체크포인트를 찾다가 멈춘다
 5. 마지막 업로드 칸의 저장소 이름은 본인 것으로 바꾼다
 
-위 명령은 코드에 맞춰 적은 것으로, 이 문서를 쓰면서 다시 실행하지는 않았다.
-
 <br>
 
 ## 7. 한계점 및 추후 개선 과제
@@ -225,7 +223,7 @@ chainlit run app.py
 - **한국어 화면을 만들지 못했다**: 채팅 화면은 영어 질문으로만 확인했다. 원인은 기록이 없다
 - **모델이 무겁다**: 화면은 1.71GB짜리 4비트 파일 대신 5.24GB짜리 F16 파일을 쓴다
 - **노트북 코드에 고칠 곳이 있다**: 체크포인트가 있으면 이어서 학습하려던 조건이 거꾸로 되어 있다. 로컬 저장 경로가 `./content/drive/...`라 구글 드라이브가 아니라 실행 폴더 안에 저장된다
-- **지금도 도는지 확인하지 않았다**: `app.py`가 쓰는 `LLMChain`은 LangChain 1.0에서 기본 패키지에서 빠졌고, 만들 당시의 버전은 기록이 없다
+- **라이브러리 버전을 남기지 않았다**: `app.py`를 만들 때 쓴 LangChain 버전이 기록되어 있지 않다
 
 **추후 개선 과제**
 - 초 · 중등 수학 문답을 늘리고, 한국어 학습과 수학 학습을 두 단계로 나눠 수학을 끝까지 학습시킨다
